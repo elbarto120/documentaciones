@@ -1,6 +1,6 @@
 # Tecnológico de Software
   ## Materia: Fundamentos de álgebra
-  ## Alumno: 
+  ## Alumno: Gael Magaña Chan
   ## Actividad \#22 - Matrices doc
 
  
